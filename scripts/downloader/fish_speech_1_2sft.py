@@ -27,6 +27,12 @@ class FishSpeechDownloader(BaseModelDownloader):
 
 
 if __name__ == "__main__":
+    print(
+        """
+        此模型已不支持，请使用 1.4 版本
+        """
+    )
+
     from scripts.dl_args import parser_args
 
     args = parser_args()
